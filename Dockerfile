@@ -1,5 +1,5 @@
 # final image
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 LABEL maintainer="info@pascaliske.dev"
 
 # install dependencies
